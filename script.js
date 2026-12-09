@@ -31,7 +31,7 @@ function renderBooks() {
   if (visibleBooks.length === 0) {
     emptyState.hidden = false;
     if (books.length === 0) {
-      emptyState.textContent = "Belum ada buku. Yuk tambahkan bacaan pertamamu! ✨";
+      emptyState.textContent = "Belum ada buku. Tambahkan! 🤩";
     } else {
       emptyState.textContent = "Tidak ada buku pada kategori ini.";
     }
